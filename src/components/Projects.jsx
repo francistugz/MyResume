@@ -6,7 +6,7 @@ export default function Projects() {
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-bold mb-10">Projects</h2>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-4 gap-8">
           {portfolio.projects.map((project) => (
             <div
               key={project.title}
