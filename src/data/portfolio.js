@@ -63,7 +63,7 @@ export const portfolio = {
       {
       title: "Badminton Queueing System",
       description:
-        "Built a CRUD web application with Laravel and MySQL.",
+        "Built a queueing system for badminton players.",
       tech: ["SVELTE", "GOLang"],
       github: "https://github.com/FrancisTogs/BBadminton_KQueueing",
     },
