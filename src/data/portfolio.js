@@ -60,6 +60,13 @@ export const portfolio = {
       tech: ["Laravel", "PHP", "MySQL"],
       github: "https://github.com/francistugz/AppDev2025",
     },
+      {
+      title: "Badminton Queueing System",
+      description:
+        "Built a CRUD web application with Laravel and MySQL.",
+      tech: ["SVELTE", "GOLang"],
+      github: "https://github.com/FrancisTogs/BBadminton_KQueueing",
+    },
   ],
 
   experience: [
